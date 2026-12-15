@@ -317,13 +317,19 @@ html[lang="en"] .hero-title{line-height:1.04;letter-spacing:-.015em;font-weight:
 .visit{padding-block:var(--sec)}
 .visit-in{display:grid;grid-template-columns:1fr minmax(280px,360px);gap:clamp(28px,5vw,80px);align-items:start}
 .info{margin-block-start:clamp(24px,3.4vw,38px);display:grid;gap:0}
-.info>div{display:grid;grid-template-columns:minmax(120px,1fr) 2fr;gap:16px;padding-block:16px;border-block-start:1px solid var(--line-soft)}
+.info>div{display:grid;grid-template-columns:18px minmax(96px,1fr) 2fr;column-gap:14px;align-items:center;padding-block:15px;border-block-start:1px solid var(--line-soft)}
+.info .ico{display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.info .ico svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.info dt{grid-column:2}
+.info dd{grid-column:3}
 .info>div:last-child{border-block-end:1px solid var(--line-soft)}
 .info dt{font-size:.78rem;color:var(--muted);letter-spacing:.02em}
 .info dd{font-size:1rem;color:var(--ink)}
 .info dd a:hover{color:var(--gold)}
 .ph{color:var(--gold);border-block-end:1px dashed var(--line);padding-block-end:2px}
 .visit-cta{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:clamp(24px,3vw,34px)}
+.visit-cta .btn{gap:.5rem;white-space:nowrap}
+.btn svg.bi{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .rates{border:1px solid var(--line);padding:clamp(20px,2.4vw,30px);border-radius:2px;background:var(--bg-2)}
 .rates-tag{font-size:.72rem;color:var(--gold);letter-spacing:.04em;margin-block-end:14px}
 .rates table{width:100%;border-collapse:collapse}
@@ -379,12 +385,15 @@ html.js .reveal.in{opacity:1;transform:none}
   .strip-facts li{padding-block:14px;border-inline-start:0;padding-inline:0}
   .strip-facts li:nth-child(1),.strip-facts li:nth-child(2){border-block-end:1px solid var(--line-soft)}
   .strip-facts li:nth-child(even){padding-inline-start:14px;border-inline-start:1px solid var(--line-soft)}
-  .cg{grid-template-columns:1fr}
-  .tile,.tile:nth-child(n){grid-column:1/-1;height:clamp(300px,74vw,420px)}
+  .cg{grid-template-columns:1fr 1fr}
+  .tile,.tile:nth-child(n){grid-column:auto;height:auto}
   .tile-cap i{opacity:1;transform:none}
   .row{grid-template-columns:1fr;gap:6px}
   .row h3{font-size:1.02rem}
-  .info>div{grid-template-columns:1fr;gap:4px;padding-block:14px}
+  .info>div{grid-template-columns:18px 1fr;column-gap:12px;row-gap:3px;padding-block:14px;align-items:start}
+  .info .ico{grid-row:1/span 2;align-self:start;margin-block-start:1px}
+  .info dt{grid-column:2;grid-row:1}
+  .info dd{grid-column:2;grid-row:2}
   .foot-nav{grid-column:1/-1}
 }
 /* ---------- breakpoint utilities ---------- */
@@ -410,12 +419,16 @@ html.js .reveal.in{opacity:1;transform:none}
   .sec-note{font-size:.9rem;margin-block-start:12px}
   .sec-head{margin-block-end:clamp(22px,6vw,32px)}
   .fine{font-size:.76rem}
-  .tile,.tile:nth-child(n){height:auto;overflow:visible;background:none}
-  .tile img{height:clamp(280px,86vw,400px);border-radius:2px}
+  .cg{column-gap:12px;row-gap:20px}
+  .tile,.tile:nth-child(n){grid-column:auto;height:auto;overflow:visible;background:none}
+  .tile picture{display:block;height:auto}
+  .tile img{width:100%;height:auto;aspect-ratio:4/5;border-radius:2px}
+  .tile:nth-child(5){grid-column:1/-1}
+  .tile:nth-child(5) img{aspect-ratio:16/10;object-position:58% 78%}
   .tile:hover img,.tile:focus-visible img{transform:none}
-  .tile-cap{position:static;background:none;color:var(--ink);padding:12px 2px 0;gap:2px}
-  .tile-cap b{font-size:1.06rem}
-  .tile-cap i{color:var(--muted);font-size:.78rem;opacity:1;transform:none}
+  .tile-cap{position:static;background:none;color:var(--ink);padding:10px 2px 0;gap:2px}
+  .tile-cap b{font-size:clamp(.9rem,3.7vw,1.02rem);line-height:1.35}
+  .tile-cap i{display:none}
   .ed-media img{height:clamp(300px,74vw,420px)}
   .ed-body p{font-size:.94rem}
   .ed-detail{margin-block-start:22px;gap:14px}
@@ -436,8 +449,9 @@ html.js .reveal.in{opacity:1;transform:none}
   .rows-sm p{max-width:40ch}
   .info dt{font-size:.72rem}
   .info dd{font-size:.95rem}
-  .visit-cta{gap:8px}
-  .visit-cta .btn{flex:1 1 0;padding:.72rem .8rem;font-size:.78rem}
+  .visit-cta{display:grid;grid-template-columns:1fr;gap:8px}
+  .visit-cta .btn{width:100%;padding:.82rem 1rem;font-size:.82rem;letter-spacing:0}
+  html[lang="en"] .visit-cta .btn{font-size:.74rem;letter-spacing:.06em}
   .rates{padding:16px 18px}
   .rates-tag{font-size:.68rem}
   .rates th{font-size:.85rem;padding-block:8px}
