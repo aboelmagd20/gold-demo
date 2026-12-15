@@ -16,7 +16,7 @@
       heroSub: 'قطع محدودة تُصاغ في الورشة: عيار معلن، وزن يُقاس أمامك، وختم دمغة على كل قطعة.',
       heroCta1: 'تصفّح المجموعات', heroCta2: 'اسأل عن قطعة',
       heroAlt: 'طقم قلائد ذهبية على خلفية داكنة',
-      heroAltLight: 'سلاسل ذهبية رقيقة وقلادة على خلفية كريمية',
+      heroAltLight: 'إسوارة ذهب مشغولة يدويًا ومرصّعة بأحجار سوداء على خلفية بيضاء',
       heroSubShort: 'عيار معلن، ووزن يُقاس أمامك، وختم على كل قطعة.',
       fact1: 'ختم دمغة على كل قطعة', fact2: 'الوزن يُقاس أمامك', fact3: 'استبدال وكسر بسعر اليوم',
       fact4: 'تفصيل وتعديل حسب الطلب',
@@ -72,7 +72,7 @@
       heroSub: 'Small runs, made in the workshop: declared karat, weight measured in front of you, and a hallmark on every piece.',
       heroCta1: 'See the collections', heroCta2: 'Ask about a piece',
       heroAlt: 'Layered gold necklaces on a dark background',
-      heroAltLight: 'Fine gold chains and a pendant on a cream background',
+      heroAltLight: 'A hand-engraved gold bracelet set with black stones on white',
       heroSubShort: 'Declared karat, weighed in front of you, and a hallmark on every piece.',
       fact1: 'Hallmarked, every piece', fact2: 'Weighed in front of you', fact3: 'Exchange and buy-back at the day rate',
       fact4: 'Custom work and resizing',
@@ -124,7 +124,7 @@
   };
 
   var lang = store.get('aurum-lang') === 'en' ? 'en' : 'ar';
-  var theme = store.get('aurum-theme') === 'light' ? 'light' : 'dark';
+  var theme = store.get('aurum-theme') === 'dark' ? 'dark' : 'light';
 
   var langBtn = document.getElementById('langBtn');
   var themeBtn = document.getElementById('themeBtn');
